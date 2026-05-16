@@ -1,0 +1,17 @@
+<%- include('partials/header') %>
+    <<%- include('partials/nav') %>
+        <section>
+            <div class="flex-container">
+                <% productos.forEach(producto=> { %>
+                    <article>
+                        <h2>
+                            <%= producto.nombre %>
+                        </h2>
+                        <p>Price: <%= producto.precio %>$</p>
+                    </article>
+                    <% }); %>
+            </div>
+        </section>
+
+
+        <%- include('partials/footer') %>

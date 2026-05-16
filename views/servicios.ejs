@@ -1,0 +1,20 @@
+<%- include('partials/header') %>
+    <<%- include('partials/nav') %>
+
+        <section>
+            <div class="flex-container">
+
+                <% servicios.forEach(servicio=> { %>
+
+                    <article>
+
+                        <h3><%= servicio.nombre %></h3>
+                        <p><%= servicio.desc %></p>
+                        
+                    </article>
+
+                    <% }); %>
+
+            </div>
+        </section>
+        <%- include('partials/footer') %>

@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    height: 60px;
+    align-content: center;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.main {
+    height: 200px;
+    align-content: center;
+    align-items: center;
+    background-color: rgba(210, 105, 30, 0.18);
+}
+
+article {
+    padding: 20px;
+    height: 150px;
+    margin-bottom: 20px;
+    background-color: rgb(232, 239, 232);
+}
+
+h3 {
+    padding: 10px;
+}
+
+
+section {
+    text-align: center;
+    display: block;
+    margin-bottom: 10px;
+
+}
+
+.flex-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+input {
+    display: block;
+    margin-bottom: 10px;
+    padding: 8px;
+    width: 100%;
+}
+
+#sincuenta {
+    text-align: center;
+}
+
+#login,
+#signup {
+    margin: 20px auto;
+    align-content: center;
+    max-width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#login input {
+    padding: 10px;
+}
+
+footer {
+    text-align: center;
+    align-content: center;
+    height: 60px;
+    background-color: tomato;
+}
+
+@media (min-width: 768px) {
+    article {
+        width: calc(50% - 25px);
+    }
+}
